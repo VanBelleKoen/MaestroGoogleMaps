@@ -1,0 +1,11 @@
+appId: com.google.android.apps.maps
+---
+- launchApp:
+    clearState: true
+- tapOn: Skip
+- tapOn: Search here
+- runScript: adress.js
+- inputText: ${output.adress.street}, ${output.adress.municipal}
+- tapOn: ${output.adress.street}
+- assertVisible: ${output.adress.street}
+- stopApp
