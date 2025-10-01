@@ -1,4 +1,4 @@
 output.adress = {
-    street: 'Topstraat 7',
-    municipal: 'Sint-Pieters-Leeuw'
+    street: 'veldkant 33 b',
+    municipal: '2020 Kontich'
 }
