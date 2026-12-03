@@ -1,11 +1,17 @@
 appId: com.google.android.apps.maps
+
+env:
+  street: 'Veldkant'
+
 ---
 - launchApp:
     clearState: true
 - tapOn: Skip
 - tapOn: Search here
 - runScript: adress.js
+- runScript: thuis.js
+
 - inputText: ${output.adress.street}, ${output.adress.municipal}
 - tapOn: ${output.adress.street}
+
 - assertVisible: ${output.adress.street}
-- stopApp
